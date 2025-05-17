@@ -14,9 +14,4 @@ spring:
       ddl-auto: update # 可以是 none、update、create、create-drop，根据需要选择
     show-sql: true # 显示执行的 SQL 语句
     open-in-view: false # 默认关闭，避免延迟加载相关问题
-  ai:
-    mcp:
-      server:
-        name: mcp-mysql-server
-        version: 1.0.0
 
