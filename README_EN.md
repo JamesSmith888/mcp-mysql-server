@@ -15,11 +15,11 @@ A Spring AI-based MCP capable of executing any SQL query.
 {
   "mcpServers": {
     "mcp-mysql-server": {
-      "command": "/home/user/IdeaProjects/mcp-mysql-server/mvnw",
+      "command": "/path/to/mcp-mysql-server/mvnw",
       "args": [
         "-q",
         "-f",
-        "/home/user/IdeaProjects/mcp-mysql-server/pom.xml",
+        "/path/to/mcp-mysql-server/pom.xml",
         "spring-boot:run"
       ]
     }
@@ -43,9 +43,9 @@ Configure the MCP server
     "mcp-mysql-server": {
       "command": "java",
       "args": [
-        "-Dloader.path=/home/user/IdeaProjects/mcp-mysql-server/src/main/resources/groovy",
+        "-Dloader.path=/path/to/mcp-mysql-server/src/main/resources/groovy",
         "-jar",
-        "/home/user/IdeaProjects/mcp-mysql-server/target/mcp-mysql-server-0.0.1-SNAPSHOT.jar"
+        "/path/to/mcp-mysql-server/target/mcp-mysql-server-0.0.1-SNAPSHOT.jar"
       ]
     }
   }
@@ -56,7 +56,7 @@ Configure the MCP server
 
 ### 2. Data Source Configuration (Minimal Configuration)
 
-Modify the `mcp-mysql-server/src/main/resources/datasource.yml` file:
+Copy `src/main/resources/datasource-example.yml` to `src/main/resources/datasource.yml` and edit it as needed (`datasource.yml` is ignored by `.gitignore`; never commit real credentials):
 
 ```yaml
 datasource:

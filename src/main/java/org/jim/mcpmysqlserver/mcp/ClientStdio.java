@@ -39,7 +39,7 @@ public class ClientStdio {
         var stdioParams = ServerParameters.builder("java")
                 .args("-jar",
                         "-Dspring.ai.mcp.server.stdio=true",
-                        "/home/user/IdeaProjects/mcp-mysql-server/target/mcp-mysql-server-0.0.1-SNAPSHOT.jar")
+                        "/path/to/mcp-mysql-server/target/mcp-mysql-server-0.0.1-SNAPSHOT.jar")
                 .build();
 
         var transport = new StdioClientTransport(stdioParams);

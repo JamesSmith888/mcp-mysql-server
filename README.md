@@ -15,11 +15,11 @@
 {
   "mcpServers": {
     "mcp-mysql-server": {
-      "command": "/home/user/IdeaProjects/mcp-mysql-server/mvnw",
+      "command": "/path/to/mcp-mysql-server/mvnw",
       "args": [
         "-q",
         "-f",
-        "/home/user/IdeaProjects/mcp-mysql-server/pom.xml",
+        "/path/to/mcp-mysql-server/pom.xml",
         "spring-boot:run"
       ]
     }
@@ -43,9 +43,9 @@
     "mcp-mysql-server": {
       "command": "java",
       "args": [
-        "-Dloader.path=/home/user/IdeaProjects/mcp-mysql-server/src/main/resources/groovy",
+        "-Dloader.path=/path/to/mcp-mysql-server/src/main/resources/groovy",
         "-jar",
-        "/home/user/IdeaProjects/mcp-mysql-server/target/mcp-mysql-server-0.0.1-SNAPSHOT.jar"
+        "/path/to/mcp-mysql-server/target/mcp-mysql-server-0.0.1-SNAPSHOT.jar"
       ]
     }
   }
@@ -56,7 +56,7 @@
 
 ### 2. 数据源配置
 
-修改 `mcp-mysql-server/src/main/resources/datasource.yml` 文件：
+复制 `src/main/resources/datasource-example.yml` 为 `src/main/resources/datasource.yml` 后按需修改（`datasource.yml` 已被 `.gitignore` 忽略，请勿提交真实凭据）：
 
 ```yaml
 datasource:

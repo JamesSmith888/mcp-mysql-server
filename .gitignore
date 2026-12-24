@@ -31,3 +31,9 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local datasource config contains credentials - never commit
+src/main/resources/datasource.yml
+.DS_Store
+logs/
+nohup.out
